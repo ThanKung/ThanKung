@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ThanKung/ThanKung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hey, I'm Than
 
-Here are some ideas to get you started:
+### 💻 Developer | 🚀 Tech Explorer | 🌙 Night Coder
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile;I+love+building+cool+stuff;Always+learning+new+things" />
+
+</div>
+
+---
+
+## 🧠 About Me
+
+```js
+const than = {
+  code: ["JavaScript", "HTML", "CSS"],
+  interests: ["Web Dev", "Open Source", "UI/UX"],
+  currentlyLearning: "New technologies everyday",
+  funFact: "Debugging at 2AM hits different 🌙"
+}
